@@ -1,4 +1,4 @@
-<img width="1024" height="390" alt="image" src="https://github.com/user-attachments/assets/2c935936-d7ea-4b4b-8081-761cd2a9b913" /># nlos_gen
+# nlos_gen
 Code:Semantic-guided GAN with frequency-enhanced transformer for non-line-of-sight reconstruction
 
 pip:
